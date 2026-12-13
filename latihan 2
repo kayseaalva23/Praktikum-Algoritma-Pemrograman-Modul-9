@@ -1,0 +1,61 @@
+ Kaysea Alva Hidayat
+# 065002600036
+# Algoritma Pemrograman Modul 9
+
+
+def buat_file():
+    nama_file = input("Masukkan Nama File: ")
+    nama = input("Masukkan Namamu: ")
+    nim = input("Masukkan NIM kamu: ")
+    angkatan = input("Masukkan tahun angkatanmu: ")
+
+    file = open(nama_file, "w")
+    file.write("Nama: " + nama + "\n")
+    file.write("NIM: " + nim + "\n")
+    file.write("Angkatan: " + angkatan + "\n")
+    file.close()
+
+    print("\nFile Berhasil Dibuat")
+
+
+def baca_file():
+    nama_file = input("Masukkan Nama File: ")
+
+    file = open(nama_file, "r")
+    print(file.read())
+    file.close()
+
+
+def tambah_file():
+    nama_file = input("Masukkan Nama File: ")
+    sahabat = input("Masukkan Nama Sahabatmu: ")
+    catatan = input("Masukkan Catatan Tambahan kamu: ")
+
+    file = open(nama_file, "a")
+    file.write("Nama Sahabat: " + sahabat + "\n")
+    file.write("Catatan: " + catatan + "\n")
+    file.close()
+
+    print("\nData Berhasil Ditambahkan")
+
+
+while True:
+    print("\n===== Program File Handling =====")
+    print("1. Membuat dan Menulis File")
+    print("2. Membaca File")
+    print("3. Menambahkan Text Pada File")
+    print("4. Keluar Dari Program")
+
+    pilih = input("\nMasukkan Pilihan Berupa Angka (1/2/3/4): ")
+
+    if pilih == "1":
+        buat_file()
+    elif pilih == "2":
+        baca_file()
+    elif pilih == "3":
+        tambah_file()
+    elif pilih == "4":
+        print("Terima Kasih Sudah Menggunakan Program Saya")
+        break
+    else:
+        print("Pilihan tidak tersedia")
