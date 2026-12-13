@@ -1,0 +1,26 @@
+# Kaysea Alva Hidayat
+# 065002600036
+# Praktikum Pemrograman Modul 9
+
+def tulis_biodata():
+    nama = input("Masukkan Nama Mu: ")
+    umur = input("Masukkan Umur Mu: ")
+    alamat = input("Masukkan Alamat Mu: ")
+    email = input("Masukkan Email Mu:")
+    doswal = input("Masukkan Dosen Wali Mu:" )
+
+    with open("Biodata.txt", "w") as file:
+        file.write(f"Nama: {nama}\n")
+        file.write(f"Umur: {umur}\n")
+        file.write(f"Alamat: {alamat}\n")
+        file.write(f"Email: {email}\n")
+        file.write(f"Dosen Wali: {doswal}\n")
+
+def baca_biodata():
+    print("\nBerikut Ini Data Kamu")
+    with open ("Biodata.txt", "r") as file:
+        print(file.read())
+
+# Memanggil kedua fungsi
+tulis_biodata()
+baca_biodata()
